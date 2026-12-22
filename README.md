@@ -21,6 +21,26 @@ The page also shows how many calls pay for themselves, and how much margin a low
 
 The logic lives in `src/core/engine.ts`, with tests in `src/core/engine.test.ts`.
 
+## Screens
+
+Pick a customer to see why they are on the list, what the data shows and what to ask first.
+
+![One customer: the signal, card payments against normal, and the opening question](docs/customer.png)
+
+**Money:** change the main guesses and watch how many calls are worth making.
+
+![The guesses and the calls that pay for themselves](docs/money.png)
+
+**Plan:** how I'd test the list before trusting it, with a clear point to stop.
+
+![A four-step plan with owners and outputs](docs/plan.png)
+
+**Ideas:** what to try once the list works, each with a cheap first test.
+
+![Five follow-up ideas with tests and measures](docs/ideas.png)
+
+<p align="center"><img src="docs/mobile.png" width="280" alt="Call First on a phone"></p>
+
 ## Run it
 
 ```bash

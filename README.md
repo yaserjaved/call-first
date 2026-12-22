@@ -2,6 +2,8 @@
 
 Live: [yaserjaved.cv/call-first](https://yaserjaved.cv/call-first/)
 
+![Call First: the ranked call list and one customer detail](docs/screenshot.png)
+
 A small tool for a retention team at a card payments company. Load a customer list and it tells you who to call first, what to offer, and whether the call is worth making at all.
 
 It runs on invented example data. Every rate in it is a labelled assumption that you can change on the page.

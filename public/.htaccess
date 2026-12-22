@@ -1,0 +1,6 @@
+# The page itself must always be fresh, or a saved copy can point to files from an older version.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "private, no-cache"
+  </FilesMatch>
+</IfModule>
